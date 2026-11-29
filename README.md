@@ -84,6 +84,7 @@
 | [0027-remove-element](https://github.com/prasanna659/DSA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/prasanna659/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/prasanna659/DSA/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/prasanna659/DSA/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/prasanna659/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/prasanna659/DSA/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prasanna659/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -234,6 +235,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/prasanna659/DSA/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/prasanna659/DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/prasanna659/DSA/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/prasanna659/DSA/tree/master/0115-distinct-subsequences) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/prasanna659/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -250,6 +252,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/prasanna659/DSA/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/prasanna659/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/prasanna659/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/prasanna659/DSA/tree/master/1386-cinema-seat-allocation) |
