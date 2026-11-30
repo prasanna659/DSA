@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/prasanna659/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prasanna659/DSA/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/prasanna659/DSA/tree/master/0012-integer-to-roman) |
 | [0070-climbing-stairs](https://github.com/prasanna659/DSA/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/prasanna659/DSA/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/prasanna659/DSA/tree/master/0486-predict-the-winner) |
@@ -40,6 +41,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prasanna659/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/prasanna659/DSA/tree/master/0006-zigzag-conversion) |
+| [0012-integer-to-roman](https://github.com/prasanna659/DSA/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/prasanna659/DSA/tree/master/0049-group-anagrams) |
 | [0115-distinct-subsequences](https://github.com/prasanna659/DSA/tree/master/0115-distinct-subsequences) |
 | [0389-find-the-difference](https://github.com/prasanna659/DSA/tree/master/0389-find-the-difference) |
@@ -149,6 +151,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/prasanna659/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prasanna659/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/prasanna659/DSA/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/prasanna659/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/prasanna659/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/prasanna659/DSA/tree/master/0141-linked-list-cycle) |
