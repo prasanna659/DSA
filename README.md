@@ -7,6 +7,7 @@
 | [0007-reverse-integer](https://github.com/prasanna659/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prasanna659/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/prasanna659/DSA/tree/master/0012-integer-to-roman) |
+| [0069-sqrtx](https://github.com/prasanna659/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/prasanna659/DSA/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/prasanna659/DSA/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/prasanna659/DSA/tree/master/0486-predict-the-winner) |
@@ -184,6 +185,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/prasanna659/DSA/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/prasanna659/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prasanna659/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/prasanna659/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -513,4 +515,8 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/prasanna659/DSA/tree/master/0494-target-sum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prasanna659/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
