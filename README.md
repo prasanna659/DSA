@@ -88,6 +88,7 @@
 | [0015-3sum](https://github.com/prasanna659/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/prasanna659/DSA/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/prasanna659/DSA/tree/master/0027-remove-element) |
+| [0040-combination-sum-ii](https://github.com/prasanna659/DSA/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/prasanna659/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/prasanna659/DSA/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/prasanna659/DSA/tree/master/0055-jump-game) |
@@ -461,6 +462,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/prasanna659/DSA/tree/master/0040-combination-sum-ii) |
 | [0494-target-sum](https://github.com/prasanna659/DSA/tree/master/0494-target-sum) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/prasanna659/DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Sliding Window
